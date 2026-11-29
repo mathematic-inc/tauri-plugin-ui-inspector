@@ -21,7 +21,7 @@ tauri-plugin-wdio = "1.5.1"
 tauri-plugin-wdio-webdriver = { version = "1.5.1", optional = true }
 
 [build-dependencies]
-tauri-build = { version = "2.7.4", features = [] }
+tauri-build = { version = "2.7.6", features = [] }
 
 [lints]
 workspace = true
