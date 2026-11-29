@@ -15,10 +15,13 @@ e2e = ["dep:tauri-plugin-wdio-webdriver"]
 [dependencies]
 tauri = { workspace = true, features = [] }
 tauri-plugin-ui-inspector = { path = "../../../crates/ui-inspector-plugin", version = "0.1.6" }
+# Pre-release 2.0.0-next.0 pairs with @wdio/tauri-service 2.0.0-next.0, the first
+# release that accepts WebdriverIO 10. Tauri 2.13 stays blocked: the webdriver
+# plugin requires gtk 0.18, and Cargo links one gtk-sys.
 # Compiled for its ACL manifest; registered only by the `e2e` feature.
-tauri-plugin-wdio = "1.5.1"
+tauri-plugin-wdio = "=2.0.0-next.0"
 # Exposes a local WebDriver only in the explicit `e2e` feature.
-tauri-plugin-wdio-webdriver = { version = "1.5.1", optional = true }
+tauri-plugin-wdio-webdriver = { version = "=2.0.0-next.0", optional = true }
 
 [build-dependencies]
 tauri-build = { version = "2.7.6", features = [] }
