@@ -269,7 +269,7 @@ importers:
         specifier: workspace:*
         version: link:../inspector
       element-source:
-        specifier: ^0.0.5
+        specifier: '>=0.0.1 <0.0.6'
         version: 0.0.5(react@19.3.1)
     devDependencies:
       react:
@@ -282,7 +282,7 @@ importers:
         specifier: workspace:*
         version: link:../inspector
       element-source:
-        specifier: ^0.0.5
+        specifier: '>=0.0.1 <0.0.6'
         version: 0.0.5(react@19.3.1)
     devDependencies:
       svelte:
@@ -295,7 +295,7 @@ importers:
         specifier: workspace:*
         version: link:../inspector
       element-source:
-        specifier: ^0.0.5
+        specifier: '>=0.0.1 <0.0.6'
         version: 0.0.5(react@19.3.1)
     devDependencies:
       vue:
@@ -305,16 +305,16 @@ importers:
   packages/inspector:
     dependencies:
       '@medv/finder':
-        specifier: ^4.0.2
+        specifier: '>=2.0.0 <5'
         version: 4.0.2
       '@tauri-apps/api':
-        specifier: ^2.12.5
+        specifier: ^2.0.0
         version: 2.12.5
       '@tauri-ui-inspector/shared':
         specifier: workspace:*
         version: link:../shared
       dom-accessibility-api:
-        specifier: ^0.7.1
+        specifier: '>=0.6.2 <0.8'
         version: 0.7.1
     devDependencies:
       acorn:
