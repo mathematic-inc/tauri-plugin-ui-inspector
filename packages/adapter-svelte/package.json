@@ -40,7 +40,7 @@
   },
   "dependencies": {
     "@tauri-ui-inspector/inspector": "workspace:*",
-    "element-source": "^0.0.5"
+    "element-source": ">=0.0.1 <0.0.6"
   },
   "devDependencies": {
     "svelte": "^5.59.2"
