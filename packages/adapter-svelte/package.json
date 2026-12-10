@@ -43,7 +43,7 @@
     "element-source": ">=0.0.1 <0.0.6"
   },
   "devDependencies": {
-    "svelte": "^5.59.2"
+    "svelte": "^5.60.0"
   },
   "peerDependencies": {
     "svelte": ">=5"
