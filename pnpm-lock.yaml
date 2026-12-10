@@ -237,7 +237,7 @@ importers:
         version: 10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(supports-color@7.2.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(supports-color@7.2.0))
       '@wdio/tauri-plugin':
         specifier: 2.0.0-next.0
-        version: 2.0.0-next.0(@tauri-apps/api@2.12.5)(@wdio/logger@10.2.0)(supports-color@7.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(supports-color@7.2.0))
+        version: 2.0.0-next.0(@tauri-apps/api@2.13.0)(@wdio/logger@10.2.0)(supports-color@7.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(supports-color@7.2.0))
       '@wdio/tauri-service':
         specifier: 2.0.0-next.0
         version: 2.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(supports-color@7.2.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(supports-color@7.2.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(supports-color@7.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(supports-color@7.2.0))
@@ -314,8 +314,8 @@ importers:
         specifier: '>=2.0.0 <5'
         version: 4.0.2
       '@tauri-apps/api':
-        specifier: ^2.0.0
-        version: 2.12.5
+        specifier: ^2.13.0
+        version: 2.13.0
       '@tauri-ui-inspector/shared':
         specifier: workspace:*
         version: link:../shared
@@ -850,8 +850,8 @@ packages:
       svelte: ^5.46.4
       vite: ^8.0.0-beta.7 || ^8.0.0
 
-  '@tauri-apps/api@2.12.5':
-    resolution: {integrity: sha512-G9QIMt5fzED+aS4QhVK3w1HWLKpLIwH/MnpCr9z1ugGEHnS2ORmqrLkc0uALOjRK4qXJy+4Yiw8LDl/KicC1Hg==}
+  '@tauri-apps/api@2.13.0':
+    resolution: {integrity: sha512-O0uLpOZcFxbHMtkSv8sE6WNTuoUu4pOHtKQn0R6GPAFNJaOgaFa+LrR3emw1jRWA9ebVC8PZUS3Q2p881yFNrA==}
 
   '@tauri-apps/cli-darwin-arm64@2.12.6':
     resolution: {integrity: sha512-Uokwk1hFfJoG54+kD8iU0St33jAIkNvojnjEfBZ6UbL5rnM10AiFwUS/2DHTJ9R4/Kba4U44v7djfMuWFTQgeg==}
@@ -2928,7 +2928,7 @@ snapshots:
       vite: 8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
       vitefu: 1.1.4(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
 
-  '@tauri-apps/api@2.12.5': {}
+  '@tauri-apps/api@2.13.0': {}
 
   '@tauri-apps/cli-darwin-arm64@2.12.6':
     optional: true
@@ -3236,9 +3236,9 @@ snapshots:
     dependencies:
       '@types/node': 22.20.7
 
-  '@wdio/tauri-plugin@2.0.0-next.0(@tauri-apps/api@2.12.5)(@wdio/logger@10.2.0)(supports-color@7.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(supports-color@7.2.0))':
+  '@wdio/tauri-plugin@2.0.0-next.0(@tauri-apps/api@2.13.0)(@wdio/logger@10.2.0)(supports-color@7.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(supports-color@7.2.0))':
     dependencies:
-      '@tauri-apps/api': 2.12.5
+      '@tauri-apps/api': 2.13.0
       '@wdio/native-spy': 2.0.0-next.0
       '@wdio/native-utils': 3.0.0-next.0(@wdio/logger@10.2.0)(supports-color@7.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(supports-color@7.2.0))
     transitivePeerDependencies:
