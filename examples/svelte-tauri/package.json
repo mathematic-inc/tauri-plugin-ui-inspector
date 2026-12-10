@@ -25,7 +25,7 @@
     "svelte": "^5.59.2"
   },
   "devDependencies": {
-    "@sveltejs/vite-plugin-svelte": "^7.3.2",
+    "@sveltejs/vite-plugin-svelte": "^7.3.3",
     "@tauri-apps/cli": "^2.12.6",
     "@types/node": "^26.6.11",
     "@types/pngjs": "^6.0.5",
